@@ -1,0 +1,31 @@
+# terraform.tfvars.example
+# -----------------------------------------------------------------------------
+# Copy to terraform.tfvars and fill in your real values:
+#     cp terraform.tfvars.example terraform.tfvars
+#
+# terraform.tfvars is gitignored (see .gitignore) so your real values never get
+# committed. This .example file contains PLACEHOLDERS ONLY.
+#
+# db_password is NOT set here on purpose -- supply it via the environment so it
+# never lands in any file:
+#     export TF_VAR_db_password="$(openssl rand -base64 24)"
+# -----------------------------------------------------------------------------
+
+# CIDR allowed to SSH (port 22). Use your current public IP as a /32.
+# Tip: export TF_VAR_admin_ip_cidr="$(curl -s ifconfig.me)/32"
+admin_ip_cidr = "203.0.113.7/32"
+
+# The domain the app is served from. You must control its DNS.
+domain_name = "scribe.example.com"
+
+# OPTIONAL: name of an EXISTING EC2 key pair in the target region for SSH.
+# Leave commented / null to rely on SSM Session Manager instead (recommended).
+# key_name = "my-existing-keypair"
+
+# --- The following all have sensible defaults; uncomment to override ---
+# region            = "us-east-1"
+# project           = "scribe"
+# instance_type     = "t3.small"
+# db_instance_class = "db.t4g.micro"
+# db_engine_version = "16.4"
+# vpc_cidr          = "10.0.0.0/16"

@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment & secrets — NEVER commit real credentials
+.env
+.env.*
+!.env.example
+
+# Terraform (state can contain secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Note: apps/api/src/db/seed-data/icd10-embeddings.json is intentionally NOT ignored —
+# it caches the ICD-10 embeddings so seeding works without an OpenAI key (generated on first seed).
+
+*.local

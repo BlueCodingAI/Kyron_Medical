@@ -1,0 +1,23 @@
+# Terraform state -- may contain secrets (e.g. the RDS password). NEVER commit.
+*.tfstate
+*.tfstate.*
+
+# Local provider/plugin cache and lock-of-environment dirs.
+.terraform/
+.terraform.lock.hcl.bak
+
+# Variable files with real values. The committed example is allowed.
+*.tfvars
+!*.tfvars.example
+
+# Saved plan files (can embed sensitive values).
+*.tfplan
+plan.out
+
+# Crash / debug logs.
+crash.log
+crash.*.log
+
+# Editor noise.
+*.swp
+.DS_Store

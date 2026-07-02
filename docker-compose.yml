@@ -1,0 +1,30 @@
+# Local development database — mirrors the RDS target (PostgreSQL 16 + pgvector).
+# Production data lives in AWS RDS; this is for local dev only.
+#
+#   docker compose up -d
+#   DATABASE_URL=postgres://scribe:scribe@localhost:5432/scribe
+#
+# If you cannot run Docker, install PostgreSQL 16 + the pgvector extension natively
+# and create a `scribe` database/user; the app only needs a reachable DATABASE_URL.
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: scribe-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: scribe
+      POSTGRES_PASSWORD: scribe
+      POSTGRES_DB: scribe
+    ports:
+      - '5432:5432'
+    volumes:
+      - scribe-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U scribe -d scribe']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  scribe-pgdata:

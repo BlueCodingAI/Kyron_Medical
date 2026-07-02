@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+
+# Allow these dependencies to run install/build scripts (pnpm blocks them by default).
+# argon2 -> native password hashing; esbuild -> tsx; sharp -> Next image optimization;
+# unrs-resolver -> Next ESLint module resolver.
+allowBuilds:
+  argon2: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

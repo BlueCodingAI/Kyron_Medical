@@ -1,0 +1,1732 @@
+[
+  {
+    "code": "I10",
+    "description": "Essential (primary) hypertension",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I11.0",
+    "description": "Hypertensive heart disease with heart failure",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I11.9",
+    "description": "Hypertensive heart disease without heart failure",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I12.0",
+    "description": "Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I12.9",
+    "description": "Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I13.0",
+    "description": "Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I20.0",
+    "description": "Unstable angina",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I20.9",
+    "description": "Angina pectoris, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I21.0",
+    "description": "ST elevation (STEMI) myocardial infarction of anterior wall",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I21.4",
+    "description": "Non-ST elevation (NSTEMI) myocardial infarction",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I21.9",
+    "description": "Acute myocardial infarction, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I25.10",
+    "description": "Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I25.9",
+    "description": "Chronic ischemic heart disease, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I48.0",
+    "description": "Paroxysmal atrial fibrillation",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I48.91",
+    "description": "Unspecified atrial fibrillation",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I49.9",
+    "description": "Cardiac arrhythmia, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I50.9",
+    "description": "Heart failure, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I50.22",
+    "description": "Chronic systolic (congestive) heart failure",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I50.32",
+    "description": "Chronic diastolic (congestive) heart failure",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I63.9",
+    "description": "Cerebral infarction, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I73.9",
+    "description": "Peripheral vascular disease, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I80.10",
+    "description": "Phlebitis and thrombophlebitis of unspecified femoral vein",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I82.409",
+    "description": "Acute embolism and thrombosis of unspecified deep veins of unspecified lower extremity",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I83.90",
+    "description": "Asymptomatic varicose veins of unspecified lower extremity",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I87.2",
+    "description": "Venous insufficiency (chronic) (peripheral)",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "I95.9",
+    "description": "Hypotension, unspecified",
+    "category": "Cardiovascular"
+  },
+  {
+    "code": "J00",
+    "description": "Acute nasopharyngitis (common cold)",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J01.90",
+    "description": "Acute sinusitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J02.9",
+    "description": "Acute pharyngitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J03.90",
+    "description": "Acute tonsillitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J06.9",
+    "description": "Acute upper respiratory infection, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J18.9",
+    "description": "Pneumonia, unspecified organism",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J20.9",
+    "description": "Acute bronchitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J30.9",
+    "description": "Allergic rhinitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J30.1",
+    "description": "Allergic rhinitis due to pollen",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J32.9",
+    "description": "Chronic sinusitis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J40",
+    "description": "Bronchitis, not specified as acute or chronic",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J42",
+    "description": "Unspecified chronic bronchitis",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J44.0",
+    "description": "Chronic obstructive pulmonary disease with (acute) lower respiratory infection",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J44.1",
+    "description": "Chronic obstructive pulmonary disease with (acute) exacerbation",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J44.9",
+    "description": "Chronic obstructive pulmonary disease, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J45.20",
+    "description": "Mild intermittent asthma, uncomplicated",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J45.40",
+    "description": "Moderate persistent asthma, uncomplicated",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J45.901",
+    "description": "Unspecified asthma with (acute) exacerbation",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J45.909",
+    "description": "Unspecified asthma, uncomplicated",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J47.9",
+    "description": "Bronchiectasis, uncomplicated",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J84.10",
+    "description": "Pulmonary fibrosis, unspecified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J90",
+    "description": "Pleural effusion, not elsewhere classified",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J96.00",
+    "description": "Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",
+    "category": "Respiratory"
+  },
+  {
+    "code": "J98.4",
+    "description": "Other disorders of lung",
+    "category": "Respiratory"
+  },
+  {
+    "code": "E11.9",
+    "description": "Type 2 diabetes mellitus without complications",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.65",
+    "description": "Type 2 diabetes mellitus with hyperglycemia",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.40",
+    "description": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.21",
+    "description": "Type 2 diabetes mellitus with diabetic nephropathy",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.319",
+    "description": "Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.42",
+    "description": "Type 2 diabetes mellitus with diabetic polyneuropathy",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E11.51",
+    "description": "Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E10.9",
+    "description": "Type 1 diabetes mellitus without complications",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E10.65",
+    "description": "Type 1 diabetes mellitus with hyperglycemia",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E13.9",
+    "description": "Other specified diabetes mellitus without complications",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E08.9",
+    "description": "Diabetes mellitus due to underlying condition without complications",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E66.01",
+    "description": "Morbid (severe) obesity due to excess calories",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E66.9",
+    "description": "Obesity, unspecified",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E78.00",
+    "description": "Pure hypercholesterolemia, unspecified",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E78.2",
+    "description": "Mixed hyperlipidemia",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E78.5",
+    "description": "Hyperlipidemia, unspecified",
+    "category": "Endocrine/Metabolic"
+  },
+  {
+    "code": "E03.9",
+    "description": "Hypothyroidism, unspecified",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E03.8",
+    "description": "Other specified hypothyroidism",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E05.90",
+    "description": "Thyrotoxicosis, unspecified without thyrotoxic crisis or storm",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E04.2",
+    "description": "Nontoxic multinodular goiter",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E06.3",
+    "description": "Autoimmune thyroiditis",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E27.40",
+    "description": "Unspecified adrenocortical insufficiency",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E55.9",
+    "description": "Vitamin D deficiency, unspecified",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E83.42",
+    "description": "Hypomagnesemia",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E86.0",
+    "description": "Dehydration",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E87.1",
+    "description": "Hypo-osmolality and hyponatremia",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E87.6",
+    "description": "Hypokalemia",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E87.5",
+    "description": "Hyperkalemia",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E16.2",
+    "description": "Hypoglycemia, unspecified",
+    "category": "Endocrine"
+  },
+  {
+    "code": "E28.2",
+    "description": "Polycystic ovarian syndrome",
+    "category": "Endocrine"
+  },
+  {
+    "code": "M54.50",
+    "description": "Low back pain, unspecified",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.51",
+    "description": "Vertebrogenic low back pain",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.59",
+    "description": "Other low back pain",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.2",
+    "description": "Cervicalgia",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.6",
+    "description": "Pain in thoracic spine",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.16",
+    "description": "Radiculopathy, lumbar region",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M54.9",
+    "description": "Dorsalgia, unspecified",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.561",
+    "description": "Pain in right knee",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.562",
+    "description": "Pain in left knee",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.569",
+    "description": "Pain in unspecified knee",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.511",
+    "description": "Pain in right shoulder",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.512",
+    "description": "Pain in left shoulder",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.551",
+    "description": "Pain in right hip",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M25.552",
+    "description": "Pain in left hip",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M17.0",
+    "description": "Bilateral primary osteoarthritis of knee",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M17.11",
+    "description": "Unilateral primary osteoarthritis, right knee",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M16.0",
+    "description": "Bilateral primary osteoarthritis of hip",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M19.90",
+    "description": "Unspecified osteoarthritis, unspecified site",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M15.0",
+    "description": "Primary generalized (osteo)arthritis",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M79.1",
+    "description": "Myalgia",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M79.601",
+    "description": "Pain in right arm",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M79.604",
+    "description": "Pain in right leg",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M79.7",
+    "description": "Fibromyalgia",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M75.100",
+    "description": "Unspecified rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M77.10",
+    "description": "Lateral epicondylitis, unspecified elbow",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M77.00",
+    "description": "Medial epicondylitis, unspecified elbow",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M62.838",
+    "description": "Other muscle spasm",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M06.9",
+    "description": "Rheumatoid arthritis, unspecified",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M10.9",
+    "description": "Gout, unspecified",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "M81.0",
+    "description": "Age-related osteoporosis without current pathological fracture",
+    "category": "Musculoskeletal"
+  },
+  {
+    "code": "K21.9",
+    "description": "Gastro-esophageal reflux disease without esophagitis",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K21.0",
+    "description": "Gastro-esophageal reflux disease with esophagitis",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K29.70",
+    "description": "Gastritis, unspecified, without bleeding",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K30",
+    "description": "Functional dyspepsia",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K52.9",
+    "description": "Noninfective gastroenteritis and colitis, unspecified",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K57.30",
+    "description": "Diverticulosis of large intestine without perforation or abscess without bleeding",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K58.0",
+    "description": "Irritable bowel syndrome with diarrhea",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K58.9",
+    "description": "Irritable bowel syndrome without diarrhea",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K59.00",
+    "description": "Constipation, unspecified",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K59.1",
+    "description": "Functional diarrhea",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K63.5",
+    "description": "Polyp of colon",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K64.9",
+    "description": "Unspecified hemorrhoids",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K80.20",
+    "description": "Calculus of gallbladder without cholecystitis without obstruction",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K76.0",
+    "description": "Fatty (change of) liver, not elsewhere classified",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K70.30",
+    "description": "Alcoholic cirrhosis of liver without ascites",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K92.2",
+    "description": "Gastrointestinal hemorrhage, unspecified",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K92.1",
+    "description": "Melena",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K25.9",
+    "description": "Gastric ulcer, unspecified as acute or chronic, without hemorrhage or perforation",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K50.90",
+    "description": "Crohn's disease, unspecified, without complications",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K51.90",
+    "description": "Ulcerative colitis, unspecified, without complications",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "K90.0",
+    "description": "Celiac disease",
+    "category": "Gastrointestinal"
+  },
+  {
+    "code": "N39.0",
+    "description": "Urinary tract infection, site not specified",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N30.00",
+    "description": "Acute cystitis without hematuria",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N30.90",
+    "description": "Cystitis, unspecified without hematuria",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N34.2",
+    "description": "Other urethritis",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N39.3",
+    "description": "Stress incontinence (female) (male)",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N39.41",
+    "description": "Urge incontinence",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "R32",
+    "description": "Unspecified urinary incontinence",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N40.0",
+    "description": "Benign prostatic hyperplasia without lower urinary tract symptoms",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N40.1",
+    "description": "Benign prostatic hyperplasia with lower urinary tract symptoms",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N41.0",
+    "description": "Acute prostatitis",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N20.0",
+    "description": "Calculus of kidney",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N20.1",
+    "description": "Calculus of ureter",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N23",
+    "description": "Unspecified renal colic",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N10",
+    "description": "Acute pyelonephritis",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N13.30",
+    "description": "Unspecified hydronephrosis",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "R31.9",
+    "description": "Hematuria, unspecified",
+    "category": "Genitourinary"
+  },
+  {
+    "code": "N18.1",
+    "description": "Chronic kidney disease, stage 1",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.2",
+    "description": "Chronic kidney disease, stage 2 (mild)",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.30",
+    "description": "Chronic kidney disease, stage 3 unspecified",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.4",
+    "description": "Chronic kidney disease, stage 4 (severe)",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.5",
+    "description": "Chronic kidney disease, stage 5",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.6",
+    "description": "End stage renal disease",
+    "category": "Renal"
+  },
+  {
+    "code": "N18.9",
+    "description": "Chronic kidney disease, unspecified",
+    "category": "Renal"
+  },
+  {
+    "code": "N17.9",
+    "description": "Acute kidney failure, unspecified",
+    "category": "Renal"
+  },
+  {
+    "code": "N19",
+    "description": "Unspecified kidney failure",
+    "category": "Renal"
+  },
+  {
+    "code": "N28.9",
+    "description": "Disorder of kidney and ureter, unspecified",
+    "category": "Renal"
+  },
+  {
+    "code": "N04.9",
+    "description": "Nephrotic syndrome with unspecified morphologic changes",
+    "category": "Renal"
+  },
+  {
+    "code": "N03.9",
+    "description": "Chronic nephritic syndrome with unspecified morphologic changes",
+    "category": "Renal"
+  },
+  {
+    "code": "G43.909",
+    "description": "Migraine, unspecified, not intractable, without status migrainosus",
+    "category": "Neurological"
+  },
+  {
+    "code": "G43.109",
+    "description": "Migraine with aura, not intractable, without status migrainosus",
+    "category": "Neurological"
+  },
+  {
+    "code": "G44.209",
+    "description": "Tension-type headache, unspecified, not intractable",
+    "category": "Neurological"
+  },
+  {
+    "code": "G40.909",
+    "description": "Epilepsy, unspecified, not intractable, without status epilepticus",
+    "category": "Neurological"
+  },
+  {
+    "code": "G47.10",
+    "description": "Hypersomnia, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G47.00",
+    "description": "Insomnia, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G47.33",
+    "description": "Obstructive sleep apnea (adult) (pediatric)",
+    "category": "Neurological"
+  },
+  {
+    "code": "G47.9",
+    "description": "Sleep disorder, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G20",
+    "description": "Parkinson's disease",
+    "category": "Neurological"
+  },
+  {
+    "code": "G35",
+    "description": "Multiple sclerosis",
+    "category": "Neurological"
+  },
+  {
+    "code": "G30.9",
+    "description": "Alzheimer's disease, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G62.9",
+    "description": "Polyneuropathy, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G56.00",
+    "description": "Carpal tunnel syndrome, unspecified upper limb",
+    "category": "Neurological"
+  },
+  {
+    "code": "G89.29",
+    "description": "Other chronic pain",
+    "category": "Neurological"
+  },
+  {
+    "code": "G93.40",
+    "description": "Encephalopathy, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G45.9",
+    "description": "Transient cerebral ischemic attack, unspecified",
+    "category": "Neurological"
+  },
+  {
+    "code": "G25.81",
+    "description": "Restless legs syndrome",
+    "category": "Neurological"
+  },
+  {
+    "code": "F41.1",
+    "description": "Generalized anxiety disorder",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F41.0",
+    "description": "Panic disorder (episodic paroxysmal anxiety)",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F41.9",
+    "description": "Anxiety disorder, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F40.10",
+    "description": "Social phobia, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F32.0",
+    "description": "Major depressive disorder, single episode, mild",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F32.1",
+    "description": "Major depressive disorder, single episode, moderate",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F32.9",
+    "description": "Major depressive disorder, single episode, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F33.0",
+    "description": "Major depressive disorder, recurrent, mild",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F33.1",
+    "description": "Major depressive disorder, recurrent, moderate",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F33.2",
+    "description": "Major depressive disorder, recurrent severe without psychotic features",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F33.9",
+    "description": "Major depressive disorder, recurrent, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F31.9",
+    "description": "Bipolar disorder, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F43.10",
+    "description": "Post-traumatic stress disorder, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F43.21",
+    "description": "Adjustment disorder with depressed mood",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F43.23",
+    "description": "Adjustment disorder with mixed anxiety and depressed mood",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F90.9",
+    "description": "Attention-deficit hyperactivity disorder, unspecified type",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F90.0",
+    "description": "Attention-deficit hyperactivity disorder, predominantly inattentive type",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F10.20",
+    "description": "Alcohol dependence, uncomplicated",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F10.10",
+    "description": "Alcohol abuse, uncomplicated",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F17.210",
+    "description": "Nicotine dependence, cigarettes, uncomplicated",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F11.20",
+    "description": "Opioid dependence, uncomplicated",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F20.9",
+    "description": "Schizophrenia, unspecified",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F84.0",
+    "description": "Autistic disorder",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "F51.01",
+    "description": "Primary insomnia",
+    "category": "Psychiatric/Behavioral"
+  },
+  {
+    "code": "L20.9",
+    "description": "Atopic dermatitis, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L21.9",
+    "description": "Seborrheic dermatitis, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L23.9",
+    "description": "Allergic contact dermatitis, unspecified cause",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L24.9",
+    "description": "Irritant contact dermatitis, unspecified cause",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L30.9",
+    "description": "Dermatitis, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L40.0",
+    "description": "Psoriasis vulgaris",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L40.9",
+    "description": "Psoriasis, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L50.9",
+    "description": "Urticaria, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L70.0",
+    "description": "Acne vulgaris",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L71.9",
+    "description": "Rosacea, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L03.115",
+    "description": "Cellulitis of right lower limb",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L03.116",
+    "description": "Cellulitis of left lower limb",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L03.90",
+    "description": "Cellulitis, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L02.91",
+    "description": "Cutaneous abscess, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L72.0",
+    "description": "Epidermal cyst",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L82.1",
+    "description": "Other seborrheic keratosis",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L57.0",
+    "description": "Actinic keratosis",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "L98.9",
+    "description": "Disorder of the skin and subcutaneous tissue, unspecified",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "B35.1",
+    "description": "Tinea unguium",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "B35.3",
+    "description": "Tinea pedis",
+    "category": "Dermatologic"
+  },
+  {
+    "code": "A09",
+    "description": "Infectious gastroenteritis and colitis, unspecified",
+    "category": "Infectious"
+  },
+  {
+    "code": "A41.9",
+    "description": "Sepsis, unspecified organism",
+    "category": "Infectious"
+  },
+  {
+    "code": "B34.9",
+    "description": "Viral infection, unspecified",
+    "category": "Infectious"
+  },
+  {
+    "code": "B37.3",
+    "description": "Candidiasis of vulva and vagina",
+    "category": "Infectious"
+  },
+  {
+    "code": "B37.0",
+    "description": "Candidal stomatitis",
+    "category": "Infectious"
+  },
+  {
+    "code": "B02.9",
+    "description": "Zoster without complications",
+    "category": "Infectious"
+  },
+  {
+    "code": "B00.9",
+    "description": "Herpesviral infection, unspecified",
+    "category": "Infectious"
+  },
+  {
+    "code": "B95.62",
+    "description": "Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere",
+    "category": "Infectious"
+  },
+  {
+    "code": "U07.1",
+    "description": "COVID-19",
+    "category": "Infectious"
+  },
+  {
+    "code": "J11.1",
+    "description": "Influenza due to unidentified influenza virus with other respiratory manifestations",
+    "category": "Infectious"
+  },
+  {
+    "code": "J10.1",
+    "description": "Influenza due to other identified influenza virus with other respiratory manifestations",
+    "category": "Infectious"
+  },
+  {
+    "code": "A49.9",
+    "description": "Bacterial infection, unspecified",
+    "category": "Infectious"
+  },
+  {
+    "code": "B96.20",
+    "description": "Unspecified Escherichia coli as the cause of diseases classified elsewhere",
+    "category": "Infectious"
+  },
+  {
+    "code": "Z20.822",
+    "description": "Contact with and (suspected) exposure to COVID-19",
+    "category": "Infectious"
+  },
+  {
+    "code": "A04.7",
+    "description": "Enterocolitis due to Clostridium difficile",
+    "category": "Infectious"
+  },
+  {
+    "code": "B86",
+    "description": "Scabies",
+    "category": "Infectious"
+  },
+  {
+    "code": "H10.9",
+    "description": "Unspecified conjunctivitis",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H10.30",
+    "description": "Unspecified acute conjunctivitis, unspecified eye",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H52.4",
+    "description": "Presbyopia",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H52.13",
+    "description": "Myopia, bilateral",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H25.9",
+    "description": "Unspecified age-related cataract",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H40.9",
+    "description": "Unspecified glaucoma",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H04.123",
+    "description": "Dry eye syndrome of bilateral lacrimal glands",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H66.90",
+    "description": "Otitis media, unspecified, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H66.001",
+    "description": "Acute suppurative otitis media without spontaneous rupture of ear drum, right ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H60.339",
+    "description": "Swimmer's ear, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H61.20",
+    "description": "Impacted cerumen, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H81.10",
+    "description": "Benign paroxysmal vertigo, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H92.09",
+    "description": "Otalgia, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H93.19",
+    "description": "Tinnitus, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "H91.90",
+    "description": "Unspecified hearing loss, unspecified ear",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "J34.2",
+    "description": "Deviated nasal septum",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "R04.0",
+    "description": "Epistaxis",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "J39.2",
+    "description": "Other diseases of pharynx",
+    "category": "Ophthalmologic/ENT"
+  },
+  {
+    "code": "D50.9",
+    "description": "Iron deficiency anemia, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D50.0",
+    "description": "Iron deficiency anemia secondary to blood loss (chronic)",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D51.0",
+    "description": "Vitamin B12 deficiency anemia due to intrinsic factor deficiency",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D52.9",
+    "description": "Folate deficiency anemia, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D64.9",
+    "description": "Anemia, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D63.1",
+    "description": "Anemia in chronic kidney disease",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D62",
+    "description": "Acute posthemorrhagic anemia",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D69.6",
+    "description": "Thrombocytopenia, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D68.9",
+    "description": "Coagulation defect, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D72.829",
+    "description": "Elevated white blood cell count, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D70.9",
+    "description": "Neutropenia, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D75.1",
+    "description": "Secondary polycythemia",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D45",
+    "description": "Polycythemia vera",
+    "category": "Hematologic"
+  },
+  {
+    "code": "D86.9",
+    "description": "Sarcoidosis, unspecified",
+    "category": "Hematologic"
+  },
+  {
+    "code": "R07.9",
+    "description": "Chest pain, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R07.89",
+    "description": "Other chest pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R07.1",
+    "description": "Chest pain on breathing",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R07.2",
+    "description": "Precordial pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R06.00",
+    "description": "Dyspnea, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R06.02",
+    "description": "Shortness of breath",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R06.2",
+    "description": "Wheezing",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R05.9",
+    "description": "Cough, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R05.1",
+    "description": "Acute cough",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R50.9",
+    "description": "Fever, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R51.9",
+    "description": "Headache, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R42",
+    "description": "Dizziness and giddiness",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R55",
+    "description": "Syncope and collapse",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R53.83",
+    "description": "Other fatigue",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R53.1",
+    "description": "Weakness",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R10.9",
+    "description": "Unspecified abdominal pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R10.11",
+    "description": "Right upper quadrant pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R10.13",
+    "description": "Epigastric pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R10.31",
+    "description": "Right lower quadrant pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R10.32",
+    "description": "Left lower quadrant pain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R11.0",
+    "description": "Nausea",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R11.2",
+    "description": "Nausea with vomiting, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R11.10",
+    "description": "Vomiting, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R19.7",
+    "description": "Diarrhea, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R21",
+    "description": "Rash and other nonspecific skin eruption",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R60.0",
+    "description": "Localized edema",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R60.9",
+    "description": "Edema, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R63.0",
+    "description": "Anorexia",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R63.4",
+    "description": "Abnormal weight loss",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R63.5",
+    "description": "Abnormal weight gain",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R73.09",
+    "description": "Other abnormal glucose",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R73.03",
+    "description": "Prediabetes",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R80.9",
+    "description": "Proteinuria, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R00.0",
+    "description": "Tachycardia, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R00.1",
+    "description": "Bradycardia, unspecified",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R00.2",
+    "description": "Palpitations",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R03.0",
+    "description": "Elevated blood-pressure reading, without diagnosis of hypertension",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R41.3",
+    "description": "Other amnesia",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R45.851",
+    "description": "Suicidal ideations",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "R56.9",
+    "description": "Unspecified convulsions",
+    "category": "Symptoms/Signs (R-codes)"
+  },
+  {
+    "code": "S52.501A",
+    "description": "Unspecified fracture of the lower end of right radius, initial encounter for closed fracture",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S52.502A",
+    "description": "Unspecified fracture of the lower end of left radius, initial encounter for closed fracture",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S62.300A",
+    "description": "Displaced fracture of unspecified metacarpal bone, initial encounter for closed fracture",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S72.001A",
+    "description": "Fracture of unspecified part of neck of right femur, initial encounter for closed fracture",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S82.001A",
+    "description": "Unspecified fracture of right patella, initial encounter for closed fracture",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S93.401A",
+    "description": "Sprain of unspecified ligament of right ankle, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S93.402A",
+    "description": "Sprain of unspecified ligament of left ankle, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S83.511A",
+    "description": "Sprain of anterior cruciate ligament of right knee, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S13.4XXA",
+    "description": "Sprain of ligaments of cervical spine, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S33.5XXA",
+    "description": "Sprain of ligaments of lumbar spine, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S60.511A",
+    "description": "Abrasion of right hand, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S61.401A",
+    "description": "Unspecified open wound of right hand, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S00.83XA",
+    "description": "Contusion of other part of head, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S06.0X0A",
+    "description": "Concussion without loss of consciousness, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "T14.90XA",
+    "description": "Injury, unspecified, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "W19.XXXA",
+    "description": "Unspecified fall, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S40.011A",
+    "description": "Contusion of right shoulder, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "S80.01XA",
+    "description": "Contusion of right knee, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "T78.40XA",
+    "description": "Allergy, unspecified, initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "T63.441A",
+    "description": "Toxic effect of venom of bees, accidental (unintentional), initial encounter",
+    "category": "Injury/Trauma"
+  },
+  {
+    "code": "N92.0",
+    "description": "Excessive and frequent menstruation with regular cycle",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N92.1",
+    "description": "Excessive and frequent menstruation with irregular cycle",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N91.2",
+    "description": "Amenorrhea, unspecified",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N94.6",
+    "description": "Dysmenorrhea, unspecified",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N95.1",
+    "description": "Menopausal and female climacteric states",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N76.0",
+    "description": "Acute vaginitis",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N89.8",
+    "description": "Other specified noninflammatory disorders of vagina",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N80.9",
+    "description": "Endometriosis, unspecified",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N83.20",
+    "description": "Unspecified ovarian cysts",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N81.10",
+    "description": "Cystocele, unspecified",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N97.9",
+    "description": "Female infertility, unspecified",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N72",
+    "description": "Inflammatory disease of cervix uteri",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "Z34.90",
+    "description": "Encounter for supervision of normal pregnancy, unspecified, unspecified trimester",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "O21.0",
+    "description": "Mild hyperemesis gravidarum",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "O26.891",
+    "description": "Other specified pregnancy related conditions, first trimester",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "Z32.01",
+    "description": "Encounter for pregnancy test, result positive",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N62",
+    "description": "Hypertrophy of breast",
+    "category": "Reproductive/OB-GYN"
+  },
+  {
+    "code": "N64.4",
+    "description": "Mastodynia",
+    "category": "Reproductive/OB-GYN"
+  }
+]

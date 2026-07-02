@@ -1,0 +1,31 @@
+{
+  "name": "kyron-clinical-scribe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Clinical Scribe Platform — provider-facing AI clinical documentation (SOAP notes + ICD-10)",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@11.5.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./apps/*\" dev",
+    "dev:api": "pnpm --filter @scribe/api dev",
+    "dev:web": "pnpm --filter @scribe/web dev",
+    "build": "pnpm --filter @scribe/shared build && pnpm --filter @scribe/api build && pnpm --filter @scribe/web build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,mjs,json,md,css}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,mjs,json,md,css}\"",
+    "db:migrate": "pnpm --filter @scribe/api db:migrate",
+    "db:seed": "pnpm --filter @scribe/api db:seed",
+    "db:reset": "pnpm --filter @scribe/api db:reset"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0"
+  }
+}

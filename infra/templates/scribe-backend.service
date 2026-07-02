@@ -1,0 +1,39 @@
+# scribe-backend.service
+# -----------------------------------------------------------------------------
+# systemd unit for the Express API. Reference copy -- the live unit is written
+# (identically) by user_data.sh.tftpl into /etc/systemd/system/.
+#
+# SECRETS: there is intentionally NO EnvironmentFile and no DB password / OpenAI
+# key / JWT secret here. The backend fetches those at startup from Secrets
+# Manager using the EC2 instance role + AWS SDK (AWS_REGION below is the only
+# AWS hint it needs). This keeps secrets out of unit files, /proc, and `systemctl
+# show` output.
+# -----------------------------------------------------------------------------
+[Unit]
+Description=Scribe Express API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=scribe
+Group=scribe
+WorkingDirectory=/opt/scribe/apps/api
+ExecStart=/usr/bin/node dist/server.js
+Environment=NODE_ENV=production
+Environment=API_PORT=4000
+# Region so the AWS SDK knows where Secrets Manager lives. NOT a secret.
+Environment=AWS_REGION=${region}
+# Fetch DB/OpenAI/JWT secrets from Secrets Manager via the instance role.
+Environment=APP_SECRETS_SOURCE=aws
+Environment=SECRET_NAME_DB=${project}/db
+Environment=SECRET_NAME_OPENAI=${project}/openai
+Environment=SECRET_NAME_JWT=${project}/jwt
+Environment=WEB_ORIGIN=https://${domain_name}
+Environment=COOKIE_SECURE=true
+Restart=always
+RestartSec=3
+# Express binds 127.0.0.1:4000 -- loopback only, reachable solely via nginx.
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,29 @@
+# scribe-frontend.service
+# -----------------------------------------------------------------------------
+# systemd unit for the Next.js frontend. Reference copy -- the live unit is
+# written (identically) by user_data.sh.tftpl into /etc/systemd/system/.
+#
+# `next start -H 127.0.0.1 -p 3000` binds loopback ONLY, so the frontend is
+# reachable solely through nginx (location / -> 127.0.0.1:3000). No secrets are
+# needed here; any browser-exposed config is baked at build time or proxied
+# through the API.
+# -----------------------------------------------------------------------------
+[Unit]
+Description=Scribe Next.js Frontend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=scribe
+Group=scribe
+WorkingDirectory=/opt/scribe/apps/web
+# Bind loopback explicitly so the dev server never listens on a routable iface.
+ExecStart=/usr/bin/npx next start -H 127.0.0.1 -p 3000
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
